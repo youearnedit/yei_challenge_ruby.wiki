@@ -39,11 +39,9 @@ Here are some CCAT resources to help you prepare. We highly suggest checking the
 
 The best conversations we can have with candidates are conversations around code. So before we schedule a technical interview, we need a sample of new or existing code you’ve written.
 
-In the technical interview, we’ll review this code together and pair program to add a feature.
+In the technical interview, we’ll review this code together and pair program to add a feature. You can submit an existing code sample or complete a code challenge.
 
-You have a couple of options:
-
-1. Submit a code sample
+#### Submit a code sample
 
 If you have existing work that matches the criteria below, great! Just attach it to your application.
 
@@ -54,11 +52,10 @@ If you have existing work that matches the criteria below, great! Just attach it
 - Tested; we need to be able to run the tests to review and pair
 - You must be allowed to share it with us!
 
-2. Complete a coding challenge
+#### Code challenges
 
 If you don’t have code you can share with us or just want to demonstrate your latest skills, you can pick any one of these challenges and spend no more than 1-3 hours.
 
-#### Code Challenges
 
 _Front End_
 
