@@ -1,5 +1,3 @@
-## Engineering Interview Process
-
 Hello! We're so thrilled you're applying to join us!
 
 Our interview process has 4 easy steps and is typically completed in 1-2 weeks.
