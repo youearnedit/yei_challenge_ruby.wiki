@@ -59,7 +59,7 @@ If you don’t have code you can share with us or just want to demonstrate your 
 
 _Front End_
 
-Write a React component that can filter and sort Github issues from a fixture. Include some basic styles; we just want to see the technical approach to CSS and you won’t be critically evaluated on the design. Use the public [Github API](https://developer.github.com/v3/) or [Github's GraphQL API](https://developer.github.com/v4/), and target the [Rails](https://github.com/rails/rails) repository as the data source for GitHub issues.
+Write a React component that can filter and sort Github issues from a [fixture](https://github.com/youearnedit/yei_challenge_ruby/files/2968199/unassigned_rails_issues.json.zip). Include some basic styles; we just want to see the technical approach to CSS and you won’t be critically evaluated on the design. Use the public [Github API](https://developer.github.com/v3/) or [Github's GraphQL API](https://developer.github.com/v4/), and target the [Rails](https://github.com/rails/rails) repository as the data source for GitHub issues.
 
 - Render title as link, description, labels, author, and comment count
 - Sort issues by title, created, last updated, and comment count
@@ -71,7 +71,7 @@ _Back End_
 
 Write an API with CRUD operations over a set of Github issues. The data store should be in-memory; we want to see how you model persistence without the complexity of standing up a real database.  Use a familiar approach like REST, GraphQL or framework of your choice. You can use the [Rails](https://github.com/rails/rails) repository, or another public repository of your choice as seed data.
 
-- Initialize database from a fixture
+- Initialize database from a [fixture](https://github.com/youearnedit/yei_challenge_ruby/files/2968199/unassigned_rails_issues.json.zip)
 - Create, read, update, and delete issues
 - Model includes title, URL, description, labels, author, and comment count
 
@@ -83,7 +83,7 @@ Bonus points for a Dockerfile that allows reviewers to build and run your code.
 
 **Evaluation**
 
-For these challenges want to see that you can: 
+For these challenges we want to see that you can: 
 
 - solve the problem pragmatically
 - write clean, well tested, well-organized code
