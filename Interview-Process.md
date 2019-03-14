@@ -1,30 +1,28 @@
-Engineering Interview Process
+## Engineering Interview Process
+
 Hello! We're so thrilled you're applying to join us!
 
 Our interview process has 4 easy steps and is typically completed in 1-2 weeks.
 
 1. Apply (optionally with code sample) - 10 minutes
 2. Complete assessments - 30 minutes to 3 hours
-  1. CCAT
-  2. Personality assessment
-  3. Optionally submit code challenge
+    - CCAT
+    - Personality assessment
+    - Optionally submit code challenge
 3. Hiring manager interview - 30 minutes
 4. Final interviews (back-to-back or separate at candidate preference)
-  1. Technical interview - 60 minutes
-    1. Pair programming
-    2. May include manager
-  2. Culture and values interview - 60 minutes
-    1. Open option for cross-functional for leads and up?
-  3. Executive interview for leadership roles - 30 minutes
-  4. HR interview - 30 minutes
+    - Technical interview - 60 minutes, which includes a pair programming component and may include the hiring manager
+    - Culture and values interview - 60 minutes, which may include cross-functional interviews for certain roles
+    - Executive interview for leadership roles - 30 minutes
+    - HR interview - 30 minutes
 
-Application
+### Application
 
 1.  What interests you in this role with us?
 2.  What are the key factors that encourage you to perform at your best?
 3.  What does a good company culture look like to you?
 
-Assessments
+### Assessments
 
 In the interest of time, I'd like to also invite you to take our assessment as the next step in our process.  We firmly believe that our most valuable asset is our people. We’ve built an amazing team and culture here, and want to continue and improve upon that trend.
 
@@ -39,7 +37,7 @@ Here are some CCAT resources to help you prepare. We highly suggest checking the
 - https://www.criteriacorp.com/resources/ccat_prep.php
 - https://www.criteriacorp.com/resources/candidates.php
 
-Code Sample
+### Code Sample
 
 The best conversations we can have with candidates are conversations around code. So before we schedule a technical interview, we need a sample of new or existing code you’ve written.
 
@@ -62,9 +60,9 @@ If you have existing work that matches the criteria below, great! Just attach it
 
 If you don’t have code you can share with us or just want to demonstrate your latest skills, you can pick any one of these challenges and spend no more than 1-3 hours.
 
-Code Challenges
+#### Code Challenges
 
-Front End
+_Front End_
 
 Write a React component that can filter and sort Github issues from a fixture. Include some basic styles; we just want to see the technical approach to CSS and you won’t be critically evaluated on the design. Use the public [Github API](https://developer.github.com/v3/) or [Github's GraphQL API](https://developer.github.com/v4/), and target the [Rails](https://github.com/rails/rails) repository as the data source for GitHub issues.
 
@@ -74,7 +72,7 @@ Write a React component that can filter and sort Github issues from a fixture. I
 - Accessible markup
 - Basic styles
 
-Back End
+_Back End_
 
 Write an API with CRUD operations over a set of Github issues. The data store should be in-memory; we want to see how you model persistence without the complexity of standing up a real database.  Use a familiar approach like REST, GraphQL or framework of your choice. You can use the [Rails](https://github.com/rails/rails) repository, or another public repository of your choice as seed data.
 
@@ -82,14 +80,13 @@ Write an API with CRUD operations over a set of Github issues. The data store sh
 - Create, read, update, and delete issues
 - Model includes title, URL, description, labels, author, and comment count
 
-Full Stack
+_Full Stack_
 
 Build a URL minifier service. The input is a URL and the output is a unique shortened URL.
 
 Bonus points for a Dockerfile that allows reviewers to build and run your code.
 
-
-Evaluation
+**Evaluation**
 
 For these challenges want to see that you can: 
 
@@ -99,7 +96,7 @@ For these challenges want to see that you can:
 
 We love looking at elegant solutions, but don't be too crafty or non-normal in your coding style. We're looking to see that you follow common standards and conventions and that you follow well-understood paradigms like DRY, separation of concerns, and good object orientation in Ruby or composition in React.
 
-Dos and Don’ts
+**Dos and Don’ts**
 
 - Prioritize quality over quantity of features
 - Specify all requirements (`package.json`, `Gemfile`, `requirements.txt`, etc.)
